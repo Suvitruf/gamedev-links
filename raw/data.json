@@ -5369,7 +5369,7 @@
     "Image": "assets/images/20/creating-a-card-shader-with-3d-content.jpg"
   },
   {
-    "Link": "https://twitter.com/hashtag/WIP?src=hash&amp;ref_src=twsrc%5Etfw",
+    "Link": "https://twitter.com/hashtag/WIP?src=hash&ref_src=twsrc%5Etfw",
     "Title": "Как при разработке Senua’s Saga: Hellblade II используются карты потоков, чтобы облака формировались и растворялись естественным образом",
     "Author": "",
     "Language": "en",
@@ -127611,6 +127611,545 @@
     ],
     "Date": "12.11.2026",
     "Image": "assets/images/301/abyssal-garden.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://ir.take2games.com/node/32701/pdf",
+    "Title": "32,5млн предзаказов GTA VI",
+    "Author": "",
+    "Language": "en",
+    "Description": "По оценке Take-Two, розничные продажи принесли $3,79 млрд за 1 день — это рекорд для индустрии развлечений.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "21.11.2026",
+    "Image": "assets/images/302/gta-sales.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.unrealengine.com/news/an-update-on-blueprints-and-the-path-to-ue6",
+    "Title": "Epic подтвердила отказ от Blueprints в UE6",
+    "Author": "",
+    "Language": "en",
+    "Description": "Геймплей переезжает на Verse и Scene Graph уже в Early Access. Пишут, что \"ИИ всё сделает\". Всем удачи с миграцией.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "20.11.2026",
+    "Image": "assets/images/302/ue6.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.bloomberg.com/news/articles/2026-11-17/take-two-s-firaxis-maker-of-civilization-cuts-a-third-of-its-staff?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDkzMjgwNywiZXhwIjoxNzk1NTM3NjA3LCJhcnRpY2xlSWQiOiJUT05OMDlLSUpIOTQwMCIsImJjb25uZWN0SWQiOiJCMUVBQkI5NjQ2QUM0REZFQTJBRkI4MjI1MzgyQTJFQSJ9.UB2VStiHDC6AEPIoF0t33xZ72QVmViJYS4hB0UM7vs8&leadSource=article-gifting",
+    "Title": "В Firaxis сократили около трети сотрудников",
+    "Author": "",
+    "Language": "en",
+    "Description": "По данным Джейсона Шрайера, под сокращение попали около 60 человек , а глава студии Хезер Хазен уйдёт в отставку. Новую XCOM пока не отменяют.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/firaxis.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://bsky.app/profile/did:plc:bhqrrxt7yyfpwguioa7rwa7x/post/3n2hmkf5tt227?ref_src=embed",
+    "Title": "Ocarina of Time возглавила продажи физических копий в США за 2026 год",
+    "Author": "Bluesky",
+    "Language": "en",
+    "Description": "По данным Circana, ремейк разошёлся тиражом более 1млн физических копий за 1 неделю . Впервые со времён Tears of the Kingdom.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/zelda-sales.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.videogameschronicle.com/news/ubisoft-is-laying-off-166-staff-in-its-montreal-and-quebec-city-offices/",
+    "Title": "Ubisoft уволила 166 сотрудников в Монреале и Квебеке",
+    "Author": "",
+    "Language": "en",
+    "Description": "По данным VGC, сокращения в основном затронули команды отменённых или пересмотренных проектов .",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/ubisoft-layoffs.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220313/https://www.videogameschronicle.com/news/ubisoft-is-laying-off-166-staff-in-its-montreal-and-quebec-city-offices/"
+  },
+  {
+    "Link": "https://www.videogameschronicle.com/news/ubisoft-has-founded-a-studio-dedicated-to-generative-ai-in-games/",
+    "Title": "Ubisoft создала ИИ-подразделение Motherbrain",
+    "Author": "",
+    "Language": "en",
+    "Description": "Команда экспериментальной игры Teammates будет развивать генеративный ИИ для геймплея .",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/motherbrain.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220313/https://www.videogameschronicle.com/news/ubisoft-has-founded-a-studio-dedicated-to-generative-ai-in-games/"
+  },
+  {
+    "Link": "https://www.metacritic.com/game/grand-theft-auto-vi/",
+    "Title": "GTA VI получила 99 баллов на Metacritic",
+    "Author": "",
+    "Language": "en",
+    "Description": "На момент выхода обзоров рейтинг был основан более чем на 130 рецензиях , а на OpenCritic игра получила 98 баллов.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/gta-reviews.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://unity.com/blog/synty-studios-acquisition",
+    "Title": "Unity купила Synty Studios",
+    "Author": "",
+    "Language": "en",
+    "Description": "Библиотеку из более 60к low-poly ассетов добавят в Unity Spark ; купленные паки и поддержка других движков пока остаются без изменений.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/synty.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220454/https://unity.com/blog/synty-studios-acquisition"
+  },
+  {
+    "Link": "https://pixijs.com/blog/pixi-3d-open-beta",
+    "Title": "PixiJS 3D вышел в открытую бету",
+    "Author": "Zyie",
+    "Language": "en",
+    "Description": "2D и 3D теперь можно смешивать в одной сцене , с WebGPU и запасным WebGL2. Всё по MIT-лицензии. API до версии 1.0 ещё может меняться.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "12.11.2026",
+    "Image": "assets/images/302/pixijs-3d.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261113222127/https://goodstuff.pixijs.io/mach-2/"
+  },
+  {
+    "Link": "https://unity.com/unity-fellowship",
+    "Title": "Unity выдаст 10 инди-командам гранты по $50к",
+    "Author": "",
+    "Language": "en",
+    "Description": "Программа Unity Fellowship не требует доли в игре или возврата денег. Заявки принимают до 18 декабря. Есть ограничения по странам, включая Россию и Беларусь.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/unity-fellowship.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220533/https://unity.com/unity-fellowship"
+  },
+  {
+    "Link": "https://variety.com/2026/awards/news/game-awards-nominations-2026-list-1236949480/",
+    "Title": "Объявлены номинанты The Game Awards 2026",
+    "Author": "Jennifer Maas",
+    "Language": "en",
+    "Description": "GTA VI претендует на 8 наград , Control Resonant и Resident Evil Requiem. Церемония пройдёт в ночь на 11 декабря.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/game-awards.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220539/https://variety.com/2026/awards/news/game-awards-nominations-2026-list-1236949480/"
+  },
+  {
+    "Link": "https://unity.com/the-unity-cli-1.0-is-here",
+    "Title": "Вышел Unity CLI 1.0",
+    "Author": "",
+    "Language": "en",
+    "Description": "Команды, флаги и формат вывода обещают сохранять совместимыми в ветке 1.x . CLI умеет собирать проект в открытом редакторе и отвечать на блокирующие диалоги.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/unity-cli.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220623/https://unity.com/the-unity-cli-1.0-is-here"
+  },
+  {
+    "Link": "https://howtomarketagame.com/2026/11/19/3-new-steam-tools/",
+    "Title": "Три инструмента для страницы игры в Steam",
+    "Author": "",
+    "Language": "en",
+    "Description": "Крис Зуковски собрал трекер очереди модерации, проверку страницы на типичные ошибки и обновил бесплатный курс по её оформлению.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "free",
+      "steam"
+    ],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/steam-tools.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220644/https://howtomarketagame.com/2026/11/19/3-new-steam-tools/"
+  },
+  {
+    "Link": "https://github.com/chromealex/AIVERSE",
+    "Title": "AIVERSE — открытый движок для работы с ИИ-агентами",
+    "Author": "",
+    "Language": "en",
+    "Description": "В движке на C++20 под MIT игры собираются из данных и готовых механик через MCP. Есть шаблоны RTS/FPS и детерминированная симуляция.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "repository",
+    "Tags": [
+      "opensource"
+    ],
+    "Date": "28.10.2026",
+    "Image": "assets/images/302/aiverse.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220704/https://github.com/chromealex/AIVERSE"
+  },
+  {
+    "Link": "https://bissieres.gumroad.com/l/FallingLeaves",
+    "Title": "Falling Leaves для Blender",
+    "Author": "",
+    "Language": "en",
+    "Description": "Бесплатный аддон для опавшей и летящей листвы : Geometry Nodes, частицы, ветер и движение вдоль кривой.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "store",
+    "Tags": [
+      "blender",
+      "free"
+    ],
+    "Date": "02.02.2026",
+    "Image": "assets/images/302/falling-leaves.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220725/https://bissieres.gumroad.com/l/FallingLeaves"
+  },
+  {
+    "Link": "https://dtf.ru/gamedev/5420814-fab-limitirovannye-assety-dlya-ue",
+    "Title": "Бесплатные ассеты Fab до 1 декабря",
+    "Author": "Ярослав",
+    "Language": "ru",
+    "Description": "Можно забрать халяву .",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "free"
+    ],
+    "Date": "18.11.2026",
+    "Image": "assets/images/302/fab.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220747/https://dtf.ru/gamedev/5420814-fab-limitirovannye-assety-dlya-ue"
+  },
+  {
+    "Link": "https://habr.com/ru/articles/1109646/",
+    "Title": "[RU] Как выбрать алгоритм рендеринга текста: SDF, MSDF, Slug, текстурный атлас или Rive?",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Сравнение способов отрисовки текста на увеличении и в перспективе: где хватает атласа, а где полезно считать контуры прямо в шейдере.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "shaders"
+    ],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/text-rendering-glyphs.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220917/https://habr.com/ru/articles/1109646/"
+  },
+  {
+    "Link": "https://habr.com/ru/articles/1108452/",
+    "Title": "[RU] Сколько стоит узнать, что у бриттона сто хитов",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Хеши ключей, SoA и общий буфер сократили пример компонента с 880 до 64 байт. Заодно данные стало проще копировать и сохранять.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/npc-data.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122220925/https://habr.com/ru/articles/1108452/"
+  },
+  {
+    "Link": "https://vkvideo.ru/video-212496568_456253792",
+    "Title": "[RU] Это российский геймдев #22 — NOT WELCOME, CENSOR и «Отдел изъятия»",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Хоррор NOT WELCOME от студии chuika попал в поле зрения IGN. Обсуждается игра про смотрителя маяка в постапокалиптическом мире и рассматривается , как записаться на плейтест.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "video",
+    "Tags": [],
+    "Date": "19.11.2026",
+    "Image": "",
+    "WaybackURL": "https://web.archive.org/web/20261122221043/https://vkvideo.ru/challenge.html?tid=Dw967n06UBpuWT3Y6LPmMt5DqN-fAg&hash429=qZKWv0-NiMP_fiWk_kFAOVeJxirKl4PBp43Hcxql0mizPePNoMZYqw8pwvdgP-hstm8Tz2UlaRxRztYdwtf-ABPXRLQ8uH2giqPUxNDXRP_Brv7tlSMBTquQ51gCB95NuP4_hXFtIcMSwycS&redirect=/%3FerrorCode=11300%26errorText=invalid%2Buser%26state=eyJzdGF0ZSI6ImRlZWJiNDRhLTYzYjUtNGVjZS1iOGFjLWI0YjA5ZTQ0MjU3ZCIsInJldHVybl90byI6Ii92aWRlby0yMTI0OTY1NjhfNDU2MjUzNzkyIiwiYXV0b2xvZ2luIjp0cnVlfQ%253D%253D&back=&sign=H4NI6EBgWSuj4PWB4J0NJQ&origin=&lang_id="
+  },
+  {
+    "Link": "https://dtf.ru/indie/5426610-kak-rabotayet-osveshchenie-v-igre-zastava",
+    "Title": "[RU] Как устроен свет в ZASTAVA",
+    "Author": "Athene Owl",
+    "Language": "ru",
+    "Description": "Логику освещения отделили от картинки : тайлы хранят один флаг, а шейдеры читают текстуру источников, чтобы фонари не ломали батчинг в браузере.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "shaders"
+    ],
+    "Date": "21.11.2026",
+    "Image": "assets/images/302/zastava.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221042/https://dtf.ru/indie/5426610-kak-rabotayet-osveshchenie-v-igre-zastava"
+  },
+  {
+    "Link": "https://newsletter.gamediscover.co/p/how-queens-domain-brutalized-its",
+    "Title": "[EN] How Queen’s Domain brutalized its way to 250k sales...",
+    "Author": "Simon Carless",
+    "Language": "en",
+    "Description": "За менее чем 3 недели продали 250к копий . До релиза собрали более 300к вишлистов, в том числе благодаря роликам для аудитории любителей сосаликов.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "20.11.2026",
+    "Image": "assets/images/302/queens-domain-chart.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221139/https://newsletter.gamediscover.co/p/how-queens-domain-brutalized-its"
+  },
+  {
+    "Link": "https://blog.febucci.com/2026/11/behind-the-scenes-chat-happy-broccoli-games-about-duck-detective/",
+    "Title": "[EN] A Behind the Scenes chat with Happy Broccoli Games about Duck Detective",
+    "Author": "Gabriele Massimiani",
+    "Language": "en",
+    "Description": "Когда денег оставалось примерно на 6 месяцев, команда сократила масштаб и отказалась от анимаций персонажей . От идеи до релиза Duck Detective прошло 9 месяцев.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "animation"
+    ],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/duck-detective.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221113/https://blog.febucci.com/2026/11/behind-the-scenes-chat-happy-broccoli-games-about-duck-detective/"
+  },
+  {
+    "Link": "https://www.ign.com/articles/rockstars-real-life-grand-theft-auto-research",
+    "Title": "[EN] Gangland Tales From the Frontline of Rockstar's Real-Life Grand Theft Auto Research",
+    "Author": "Kirk McKeand",
+    "Language": "en",
+    "Description": "Ночные поездки с полицией, разговоры с контрабандистами и участниками банд становились материалом для персонажей, диалогов и мира GTA .",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/rockstar-research.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221133/https://www.ign.com/articles/rockstars-real-life-grand-theft-auto-research"
+  },
+  {
+    "Link": "https://x.com/FaruqTawsif/status/2122530885543342426?a=3sGxNMTdnv4SZI_bS7c&s=20",
+    "Title": "[EN] Blender Artist Breaks Down Spider-Verse-Style Hand-Painted Effect",
+    "Author": "",
+    "Language": "en",
+    "Description": "Эффект «разлетающихся слоёв» для стилизованных объектов в Blender с покраской текстур через Ucupaint.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "social",
+    "Tags": [
+      "blender"
+    ],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/spider-verse.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://docs.google.com/presentation/d/12tJT9IxiqyIznu-V1WKndcJPTaacGTv4XDWcz1mdwYU/edit?usp=sharing",
+    "Title": "[EN] Global Mobile & Non-Gaming Market Report (October 2026)",
+    "Author": "",
+    "Language": "en",
+    "Description": "По сводке Мариуша Гасевского , Android даёт 76% установок, а iOS — 67% чистой выручки издателей. В отчёте также сравниваются реклама, подписки и удержание.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "01.01.1970",
+    "Image": "assets/images/302/mobile-report.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221254/https://docs.google.com/presentation/d/12tJT9IxiqyIznu-V1WKndcJPTaacGTv4XDWcz1mdwYU/edit?usp=sharing#slide=id.g38b8e73d582_0_553"
+  },
+  {
+    "Link": "https://80.lv/articles/full-circle-building-terminal-escape-from-tarkov-s-final-location",
+    "Title": "[EN] Full Circle: Building Terminal, Escape from Tarkov's Final Location",
+    "Author": "Battlestate Games",
+    "Language": "en",
+    "Description": "Ночное освещение, катсцены и оптимизация Terminal : одни lens flares съедали около 40% производительности, пока для них не добавили отсечение невидимых.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/tarkov-terminal.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221217/https://80.lv/articles/full-circle-building-terminal-escape-from-tarkov-s-final-location"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=Nw8SRnL5Bhw",
+    "Title": "[EN] The Gamespot Journalist Who Went on To Make Hades | Greg Kasavin",
+    "Author": "@abdo.reda.m",
+    "Language": "en",
+    "Description": "Интервью о переходе Грега Касавина из игровой журналистики в разработку и пути к Hades в Supergiant Games.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "video",
+    "Tags": [],
+    "Date": "18.11.2026",
+    "Image": "assets/images/302/maxresdefault.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221312/https://www.youtube.com/watch?v=Nw8SRnL5Bhw"
+  },
+  {
+    "Link": "https://80.lv/articles/how-beamng-drive-brought-its-soft-body-physics-to-ps5",
+    "Title": "[EN] How BeamNG.drive Brought Its Soft-Body Physics to PS5",
+    "Author": "BeamNG Studio",
+    "Language": "en",
+    "Description": "Физику оставили общей с ПК , а память, рендеринг и интерфейс переработали под консоль. Большинство оптимизаций пригодилось и другим платформам.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "playstation"
+    ],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/beamng.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221321/https://80.lv/articles/how-beamng-drive-brought-its-soft-body-physics-to-ps5"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=jkA_wyPjdpE",
+    "Title": "[EN] Why Fairgame$ Took Three Years to Die",
+    "Author": "@orboakin8074",
+    "Language": "en",
+    "Description": "Видео о том, как кадровые решения и отсутствие жёсткой обратной связи могли затянуть разработку Fairgame$ после неудачных тестов.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "video",
+    "Tags": [],
+    "Date": "20.11.2026",
+    "Image": "assets/images/302/maxresdefault_2.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221358/https://www.youtube.com/watch?v=jkA_wyPjdpE"
+  },
+  {
+    "Link": "https://www.unrealengine.com/developer-interviews/say-cheese-recreating-an-iconic-2d-art-style-with-ue5-in-blueys-happy-snaps",
+    "Title": "[EN] Say cheese! Recreating an iconic 2D art style with UE5 in Bluey’s Happy Snaps",
+    "Author": "",
+    "Language": "en",
+    "Description": "Персонажей собрали из плоскостей с SDF-текстурами , а риг и анимации делали как для 3D. Для контуров пришлось расширить рендерер UE5.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unreal engine",
+      "animation"
+    ],
+    "Date": "16.11.2026",
+    "Image": "assets/images/302/bluey.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://80.lv/articles/creating-real-time-desert-temple-environment-in-unreal-engine-5",
+    "Title": "[EN] Creating Real-Time Desert Temple Environment In Unreal Engine 5",
+    "Author": "Marc Castells",
+    "Language": "en",
+    "Description": "Повторное использование зданий и скал, RGB-маски и Runtime Virtual Texturing помогли расширить концепт до полноценной сцены с несколькими ракурсами.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "18.11.2026",
+    "Image": "assets/images/302/desert-temple.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261122221407/https://80.lv/articles/creating-real-time-desert-temple-environment-in-unreal-engine-5"
+  },
+  {
+    "Link": "https://newsletter.gamediscover.co/p/examining-pc-game-trends-beyond-the",
+    "Title": "[EN] Examining PC game trends: beyond the Steam tag!",
+    "Author": "Simon Carless",
+    "Language": "en",
+    "Description": "GameDiscoverCo сгруппировала игры в 1,4к микротрендов поверх тегов Steam; среди заметных направлений — проверки на КПП и выживание с машиной.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [
+      "steam"
+    ],
+    "Date": "17.11.2026",
+    "Image": "assets/images/302/steam-trends-list.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://80.lv/articles/the-binding-of-isaac-creator-on-its-staying-power-ideas-for-his-games",
+    "Title": "[EN] The Binding of Isaac Creator on Its Staying Power & Ideas for His Games",
+    "Author": "Edmund McMillen",
+    "Language": "en",
+    "Description": "Макмиллен придумывает предметы от темы или готового игрового архетипа . Многие механики Isaac перенеслись в пошаговую Mewgenics, а в обратную сторону это работает хуже.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "18.11.2026",
+    "Image": "assets/images/302/isaac.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.jacktollenaar.top/articles/split-rc.html",
+    "Title": "[EN] Split Radiance Cascades",
+    "Author": "",
+    "Language": "en",
+    "Description": "Глобальное освещение через разреженные пробы и разбиение лучей , с HLSL-примерами, LOD и накоплением нескольких отражений; остаются утечки света и мягкие тени.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "06.11.2026",
+    "Image": "assets/images/302/split-rc.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.linkedin.com/pulse/sss-tricky-play-albedo-remapping-maximilian-tarpini-avhff/",
+    "Title": "[EN] SSS and The Tricky Play of Albedo Remapping",
+    "Author": "",
+    "Language": "en",
+    "Description": "Почему одинаковые цвет и радиус SSS дают разный результат в моделях Disney, Imageworks, Pixar, Framestore и Adobe, и как учесть полное внутреннее отражение.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "11.11.2026",
+    "Image": "assets/images/302/sss.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://dtf.ru/apanasik/5423711-gazeta-v-arcanum-sgeneratednaya-tekstura",
+    "Title": "Газета в Arcanum — это сгенерированная текстура",
+    "Author": "Andrei Apanasik",
+    "Language": "ru",
+    "Description": "Газета собирается в рантайме из спрайтов символов , а текст выбирается из очереди игровых событий, которую проверяют в полночь.",
+    "DigestNumber": 302,
+    "DigestDate": "2026-11-22",
+    "Type": "article",
+    "Tags": [],
+    "Date": "19.11.2026",
+    "Image": "assets/images/302/arcanum.jpg",
     "WaybackURL": ""
   }
 ]

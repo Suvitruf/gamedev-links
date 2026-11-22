@@ -209,7 +209,7 @@ def extract_resources_from_digest(html):
         link_in_h3 = re.search(r'<a\s+href="([^"]+)"[^>]*>(.*?)</a>', h3_inner, re.DOTALL)
 
         if link_in_h3:
-            link = link_in_h3.group(1).strip()
+            link = unescape(link_in_h3.group(1).strip())
             title = re.sub(r'<[^>]+>', '', link_in_h3.group(2)).strip()
         else:
             # Format 2: <h3>Title</h3> — link in content block after
@@ -238,7 +238,7 @@ def extract_resources_from_digest(html):
                     continue
                 if not candidate.startswith('http'):
                     continue
-                link = candidate
+                link = unescape(candidate)
                 break
 
         # Check for YouTube iframe embeds
@@ -309,7 +309,7 @@ def extract_image_map(html):
         # Extract resource link (same logic as extract_resources_from_digest)
         link_in_h3 = re.search(r'<a\s+href="([^"]+)"[^>]*>', h3_inner, re.DOTALL)
         if link_in_h3:
-            resource_link = link_in_h3.group(1).strip()
+            resource_link = unescape(link_in_h3.group(1).strip())
         else:
             block_links = re.findall(r'<a\s+href="([^"]+)"', block_html)
             resource_link = None
@@ -320,7 +320,7 @@ def extract_image_map(html):
                     continue
                 if not candidate.startswith('http'):
                     continue
-                resource_link = candidate
+                resource_link = unescape(candidate)
                 break
 
         if not resource_link:
