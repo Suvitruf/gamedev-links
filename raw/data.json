@@ -129415,5 +129415,639 @@
     "Date": "04.12.2026",
     "Image": "assets/images/304/dispatch.jpg",
     "WaybackURL": ""
+  },
+  {
+    "Link": "https://store.steampowered.com/news/app/4150720/view/699909759597282652",
+    "Title": "Drunken Goddess Reflux разошлась тиражом более 2 млн копий",
+    "Author": "",
+    "Language": "en",
+    "Description": "Вместе с новостью о продажах Фуюки Хаяси опубликовал праздничный арт от odyk.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "store",
+    "Tags": [
+      "steam"
+    ],
+    "Date": "12.12.2026",
+    "Image": "assets/images/305/drunken-goddess.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213215955/https://store.steampowered.com/news/app/4150720/view/699909759597282652"
+  },
+  {
+    "Link": "https://unity.com/blog/unity-6.7-lts-is-now-available",
+    "Title": "Вышла Unity 6.7 LTS",
+    "Author": "",
+    "Language": "en",
+    "Description": "Словари теперь можно редактировать прямо в инспекторе . А Project Auditor подсветит код, который зависит от Mono и может сломаться при переходе на CoreCLR в Unity 7.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/unity-lts.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220052/https://unity.com/blog/unity-6.7-lts-is-now-available"
+  },
+  {
+    "Link": "https://store.steampowered.com/news/group/4145017/view/696531338090514086?l=russian",
+    "Title": "В Steam можно устраивать распродажи прямо на странице разработчика",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Запланировать распродажу на срок до 30 дней можно и на странице издателя или серии игр. Одновременно на странице показывается только одна акция.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "store",
+    "Tags": [
+      "steam"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/steam-sales.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220019/https://store.steampowered.com/news/group/4145017/view/696531338090514086?l=russian"
+  },
+  {
+    "Link": "https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available",
+    "Title": "Вышел Unreal Engine 5.9",
+    "Author": "",
+    "Language": "en",
+    "Description": "Вернули экспериментальную поддержку браузеров на WebAssembly и WebGPU. Пока нужны C++-проект и движок, собранный из исходников.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/unreal-engine.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220042/https://www.unrealengine.com/news/unreal-engine-5-9-is-now-available"
+  },
+  {
+    "Link": "https://forums.unrealengine.com/t/metahuman-5-9-released/2880278",
+    "Title": "Вышел MetaHuman 5.9",
+    "Author": "",
+    "Language": "en",
+    "Description": "Пакетную обработку дублей в MetaHuman Animator теперь можно автоматизировать на Python вплоть до экспорта готовых анимаций.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine",
+      "animation"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/metahuman-characters.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220057/https://forums.unrealengine.com/t/metahuman-5-9-released/2880278"
+  },
+  {
+    "Link": "https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9",
+    "Title": "Epic разрешила публично выкладывать исходники Unreal Engine",
+    "Author": "",
+    "Language": "en",
+    "Description": "Можно публиковать и свои форки , но код движка остаётся под EULA Epic. Ставки роялти не изменились.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/metahuman.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220113/https://www.unrealengine.com/news/whats-changing-in-the-unreal-engine-eula-with-5-9"
+  },
+  {
+    "Link": "https://defold.com/2026/12/10/Defold-1-14-2/",
+    "Title": "Вышел Defold 1.14.2",
+    "Author": "Defold Foundation",
+    "Language": "en",
+    "Description": "Добавили многопоточную 2D-физику и слои скелетной анимации . Текст теперь можно пустить по дуге прямо в редакторе или по 3D-кривой Безье из Lua.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "animation"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/defold.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220121/https://defold.com/2026/12/10/Defold-1-14-2/"
+  },
+  {
+    "Link": "https://sbox.game/news/aurora-borealis",
+    "Title": "В s&box заменили рендерер Source 2",
+    "Author": "",
+    "Language": "en",
+    "Description": "Игра, редактор и Hammer теперь работают на Borealis , открытом рендерере на Vulkan с шейдерами на Slang. 15 декабря s&amp;box станет бесплатной в Steam.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "free",
+      "steam",
+      "shaders"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/borealis.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220126/https://sbox.game/news/aurora-borealis"
+  },
+  {
+    "Link": "https://godotengine.org/releases/4.8/",
+    "Title": "Вышел Godot 4.8",
+    "Author": "",
+    "Language": "en",
+    "Description": "Android SDK и JDK теперь можно установить прямо из редактора . А для следов от шин и взмахов меча появился Trail3D.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "godot"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/godot.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220216/https://godotengine.org/releases/4.8/"
+  },
+  {
+    "Link": "https://x.com/onimusha_capcom/status/2130122134962020514",
+    "Title": "Продажи Onimusha: Way of the Sword достигли 2 млн копий",
+    "Author": "",
+    "Language": "en",
+    "Description": "Первый миллион копий купили за 1 день. Отметку в 2млн игра прошла через 3 месяца после релиза.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "social",
+    "Tags": [],
+    "Date": "08.12.2026",
+    "Image": "assets/images/305/onimusha.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://x.com/thewitcher/status/2131529138536366537?s=46",
+    "Title": "«Ведьмак 4» набрал 1 млн вишлистов",
+    "Author": "",
+    "Language": "en",
+    "Description": "На это ушло меньше 24 часов с открытия страниц игры в цифровых магазинах.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "social",
+    "Tags": [],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/witcher.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027",
+    "Title": "Продажи 007 First Light превысили 5 млн копий",
+    "Author": "",
+    "Language": "en",
+    "Description": "По данным IO Interactive, ни одна игра студии не продавалась так быстро . В феврале 2027-го выйдет миссия Crown of Aleph с Doja Cat и Ленни Кравицем.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/first-light.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220246/https://ioi.dk/007firstlightgame/news/2026/crown-of-aleph-is-launching-in-february-2027"
+  },
+  {
+    "Link": "https://dtf.ru/games/5465598-gta-vi-i-the-blood-of-dawnwalker-itogi-nagrazhdeniya-the-game-awards",
+    "Title": "GTA VI стала игрой года на The Game Awards 2026",
+    "Author": "bewareofgod",
+    "Language": "ru",
+    "Description": "У Rockstar 8 побед в 9 номинациях . За арт-дизайн наградили ремейк Ocarina of Time, а лучшей RPG признали The Blood of Dawnwalker.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/tga.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220301/https://dtf.ru/games/5465598-gta-vi-i-the-blood-of-dawnwalker-itogi-nagrazhdeniya-the-game-awards"
+  },
+  {
+    "Link": "https://staticctf.ubisoft.com/8aefmxkxpxwl/1Rzhw5vGk1GrCqvisrMIYZ/d4c070633bedf84ab275fa2ddbbab723/PR_09_12_2026_EN_-_vF.pdf#page=2",
+    "Title": "Tencent вложит в Ubisoft ещё €448 млн",
+    "Author": "",
+    "Language": "en",
+    "Description": "После закрытия сделки доля Tencent в Vantage Studios вырастет до 29,56% , а при полной конвертации облигаций студии в акции достигнет 32,53%.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/ubisoft.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220310/https://staticctf.ubisoft.com/8aefmxkxpxwl/1Rzhw5vGk1GrCqvisrMIYZ/d4c070633bedf84ab275fa2ddbbab723/PR_09_12_2026_EN_-_vF.pdf"
+  },
+  {
+    "Link": "https://x.com/himawari_hito/status/2130031390569934887?s=20",
+    "Title": "Бесплатный шейдер для Blender в стиле Spider-Verse",
+    "Author": "",
+    "Language": "en",
+    "Description": "Tawan Sunflower выложил шейдер для Blender 5.3 с эффектом растровой печати, как в комиксах.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "social",
+    "Tags": [
+      "blender",
+      "free",
+      "shaders"
+    ],
+    "Date": "07.12.2026",
+    "Image": "assets/images/305/comic-shader.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=JXiHcFZOSnY",
+    "Title": "[RU] Посиделки с инди #20: Dead Weight — Больше никаких дорогих игр",
+    "Author": "@tutucker4226",
+    "Language": "ru",
+    "Description": "К релизу Dead Weight набрала 170к вишлистов , но конверсия в продажи оказалась ниже ожиданий. По оценке Павла Бельченко из Klukva Games, вишлист с рекламы в X обходился в среднем примерно в 60 центов.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/maxresdefault.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220405/https://www.youtube.com/watch?v=JXiHcFZOSnY"
+  },
+  {
+    "Link": "https://dtf.ru/gameindustry/5460660-skidki-i-bonusy-v-onlayn-igrah",
+    "Title": "[RU] Что скидки и бонусы делают с выручкой онлайн-игры и что было после Черной Пятницы",
+    "Author": "Олег Царьков",
+    "Language": "ru",
+    "Description": "В одной из игр со скидкой продали на 22,3% больше предметов , а выручка по ним упала на 4,1%. Ещё в одном случае спад продаж после акции съел около половины дополнительной прибыли.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "08.12.2026",
+    "Image": "assets/images/305/black-friday.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220349/https://dtf.ru/gameindustry/5460660-skidki-i-bonusy-v-onlayn-igrah"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=0n0kuWw_ut4",
+    "Title": "[RU] Маркетинг инди-игр",
+    "Author": "@BayunTheCat",
+    "Language": "ru",
+    "Description": "Как в Inner Pocket выбирают по 3–4 игры в год для издания и при чём тут поиск игры на вечер для двоих.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/maxresdefault_2.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220425/https://www.youtube.com/watch?v=0n0kuWw_ut4"
+  },
+  {
+    "Link": "https://habr.com/ru/articles/1116148/",
+    "Title": "[RU] Математика сёрфинга в Counter-Strike",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Почему на крутой рампе игрок всё время падает и как Эндрю Хили научил бота проходить сёрф-карту с отставанием от мирового рекорда примерно на 1,3 секунды.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/surf.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220646/https://habr.com/ru/articles/1116148/"
+  },
+  {
+    "Link": "https://vkvideo.ru/video-212496568_456254068",
+    "Title": "[RU] Это российский геймдев #25 — «Ларёк на улице Ленина», Going my way? и новые игры на VK Play",
+    "Author": "",
+    "Language": "ru",
+    "Description": "В новом выпуске VK Play — трейлер «Ларька на улице Ленина» с озвучкой Сергея Чонишвили, кооператив на 20 игроков Infinite Fireball и симулятор кредитного инспектора Loan Approved.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [],
+    "Date": "01.01.1970",
+    "Image": "",
+    "WaybackURL": "https://web.archive.org/web/20261213220444/https://vkvideo.ru/video-212496568_456254068"
+  },
+  {
+    "Link": "https://habr.com/ru/articles/1117578/",
+    "Title": "[RU] Особенности промышленного разведения синьоров",
+    "Author": "",
+    "Language": "ru",
+    "Description": "В примере из статьи программист, который оптимизировал загрузку уровня за 2 недели, принёс аутсорсеру в 6 раз меньше выручки , чем его коллега, провозившийся с задачей 3 месяца.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/seniors.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220513/https://habr.com/ru/articles/1117578/"
+  },
+  {
+    "Link": "https://dtf.ru/games/5463158-intervyu-s-andreem-shumakovym-o-voyne-mirov-sibir",
+    "Title": "[RU] «Хочется, чтобы игрок быстро думал и импровизировал»: интервью DTF с геймдиректором «Войны Миров: Сибирь» Андреем Шумаковым",
+    "Author": "HumbleKnight",
+    "Language": "ru",
+    "Description": "Команда уже работала с Unity, но для «Сибири» пришлось доработать HDRP и переписать часть симуляции одежды, волос и воды .",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/siberia.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220632/https://dtf.ru/games/5463158-intervyu-s-andreem-shumakovym-o-voyne-mirov-sibir"
+  },
+  {
+    "Link": "https://habr.com/ru/articles/1119488/",
+    "Title": "[RU] Глазами противника: как в 1997 году без исходников вписали в DOOM2.EXE «картинку в картинке»",
+    "Author": "",
+    "Language": "ru",
+    "Description": "Патч DoomKIT рисовал сцену дважды за кадр . Для окошка соперника размером 64×32 пикселя он держал отдельную копию таблиц рендера.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "13.12.2026",
+    "Image": "assets/images/305/doom.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220710/https://habr.com/ru/articles/1119488/"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=3IptCSOpJHQ",
+    "Title": "[EN] How Nintendo Remade Ocarina of Time",
+    "Author": "@KTSpeedruns",
+    "Language": "en",
+    "Description": "Эйдзи Аонума предложил расставить по Хайрулу точки быстрого перемещения , а потом сам же попросил их убрать. Слишком много интересного игроки пропускали по дороге.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [
+      "nintendo"
+    ],
+    "Date": "05.12.2026",
+    "Image": "assets/images/305/maxresdefault_3.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.unrealengine.com/news/how-we-shipped-unreal-engine-5-9-for-the-web-with-an-agent-swarm",
+    "Title": "[EN] How we shipped Unreal Engine 5.9 for the web with an agent swarm",
+    "Author": "",
+    "Language": "en",
+    "Description": "За 1 неделю инженеры Epic с помощью ИИ-агентов внесли почти 700 изменений и исправили больше 240 багов . За 1 день ручного тестирования нашли 23 бага, которые пропустили автотесты.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/unreal-web.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=ZIWO1a63GGw",
+    "Title": "[EN] How Probably Stolen Became 2026's Indie SENSATION | Dev Dive",
+    "Author": "",
+    "Language": "en",
+    "Description": "У демки Deep Space Emporium в Steam было больше 100 отзывов и все положительные, а игроков мало. Разработчик объясняет, почему переделал графику для Probably Stolen .",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [
+      "steam"
+    ],
+    "Date": "07.12.2026",
+    "Image": "assets/images/305/maxresdefault_4.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220922/https://www.youtube.com/watch?v=ZIWO1a63GGw"
+  },
+  {
+    "Link": "https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine",
+    "Title": "[EN] How to Build Game-Ready 3D Model of WWII RAF Pilot in Unreal Engine",
+    "Author": "Anton Komarov",
+    "Language": "en",
+    "Description": "В Marvelous Designer Антон Комаров надул внутри парашютного ранца «подушку» , чтобы придать ему объём и получить естественные складки на ткани.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/raf-pilot.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261212050017/https://80.lv/articles/how-to-build-game-ready-3d-model-of-wwii-raf-pilot-in-unreal-engine"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=WWwPQmlrx1Q",
+    "Title": "[EN] Guns of Eschaton - The Big Unreal Engine 5 Tech Deep Dive + Dev Interview [Sponsored]",
+    "Author": "@yoimmoon",
+    "Language": "en",
+    "Description": "В Guns of Eschaton оставили программный Lumen даже на Xbox Series S . Ради глобального освещения и отражений разработчики при необходимости снижали разрешение.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [
+      "unreal engine",
+      "xbox"
+    ],
+    "Date": "08.12.2026",
+    "Image": "assets/images/305/maxresdefault_5.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220912/https://www.youtube.com/watch?v=WWwPQmlrx1Q"
+  },
+  {
+    "Link": "https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine",
+    "Title": "[EN] Recreating a Painterly Arcane Environment in Unreal Engine",
+    "Author": "Juyeon Lee",
+    "Language": "en",
+    "Description": "В сцене Juyeon Lee цвет неба и растений зависит от угла солнца . По мере того как темнеет, в окнах домов и трамвая загорается свет.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/arcane.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220928/https://80.lv/articles/recreating-a-painterly-arcane-environment-in-unreal-engine"
+  },
+  {
+    "Link": "https://unity.com/blog/hell-maiden-unity-timeline-level-design",
+    "Title": "[EN] How Hell Maiden uses Unity’s Timeline for roguelite levels",
+    "Author": "",
+    "Language": "en",
+    "Description": "Весь 12-минутный забег собрали в Timeline . Для волн врагов, диалогов и ловушек завели отдельные дорожки, которые во время тестов можно отключать целиком.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/hell-maiden.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213220958/https://unity.com/blog/hell-maiden-unity-timeline-level-design"
+  },
+  {
+    "Link": "https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/",
+    "Title": "[EN] Anisotropic filtering for neural texture compression",
+    "Author": "Shin Fujieda",
+    "Language": "en",
+    "Description": "В AMD добавили анизотропную фильтрацию к нейросетевому сжатию текстур . При одинаковом расходе памяти обычный BC7 с анизотропной фильтрацией дал лучшую картинку во всех 10 тестах.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "ai"
+    ],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/filtering.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221012/https://gpuopen.com/learn/af-ntc-anisotropic-filtering-research/"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=VtRfD6vw3wQ",
+    "Title": "[EN] How The Hell Do I Make A \"Pixel-Perfect\" Game",
+    "Author": "@REDXvp",
+    "Language": "en",
+    "Description": "Почему дрожание спрайтов при движении камеры легко проглядеть в редакторе Unity и как поймать его в билде на низком разрешении.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [
+      "unity"
+    ],
+    "Date": "07.12.2026",
+    "Image": "assets/images/305/maxresdefault_6.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221050/https://www.youtube.com/watch?v=VtRfD6vw3wQ"
+  },
+  {
+    "Link": "https://unity.com/blog/vespertales-flood-fill-light",
+    "Title": "[EN] How Vespertales uses custom flood fill lighting in Unity",
+    "Author": "",
+    "Language": "en",
+    "Description": "Процессор считает освещение на участке в 48×48 тайлов вокруг игрока. Сколько бы там ни было источников света, шейдеру хватает одной выборки из текстуры.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unity",
+      "shaders"
+    ],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/vespertales.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221037/https://unity.com/blog/vespertales-flood-fill-light"
+  },
+  {
+    "Link": "https://80.lv/articles/recreating-angelina-jolie-in-3d-with-metahuman-unreal-engine",
+    "Title": "[EN] Recreating Angelina Jolie in 3D with MetaHuman & Unreal Engine",
+    "Author": "Ivailo Ivanov",
+    "Language": "en",
+    "Description": "Чтобы из причёски выбивались целые пряди, Ивайло Иванов применил смещение и шум в XGen к случайно выбранным группам волос.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "unreal engine"
+    ],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/jolie.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221128/https://80.lv/articles/recreating-angelina-jolie-in-3d-with-metahuman-unreal-engine"
+  },
+  {
+    "Link": "https://newsletter.gamediscover.co/p/ai-usage-and-steam-games-this-is",
+    "Title": "[EN] AI usage & Steam games: this is what’ll happen next",
+    "Author": "Simon Carless",
+    "Language": "en",
+    "Description": "Симулятор склада Shelf-Made Tycoon сделали с помощью Claude Code и за 14 дней продали около 2,7к копий. Игроки построили склады крупнее тех, что тестировал разработчик, и погрузчики с грузовиками в...",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "steam",
+      "ai"
+    ],
+    "Date": "08.12.2026",
+    "Image": "assets/images/305/ai-games.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221105/https://newsletter.gamediscover.co/p/ai-usage-and-steam-games-this-is"
+  },
+  {
+    "Link": "https://gpuopen.com/learn/dags-generative-rendering-research/",
+    "Title": "[EN] Turning a frozen diffusion transformer into a high-fidelity, controllable renderer",
+    "Author": "Karthik Mohan Kumar",
+    "Language": "en",
+    "Description": "В AMD превратили FLUX.2 в рендерер , не меняя веса самой модели. Два отдельных модуля позволяют менять освещение и геометрию сцены независимо друг от друга.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [],
+    "Date": "07.12.2026",
+    "Image": "assets/images/305/dags.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221129/https://gpuopen.com/learn/dags-generative-rendering-research/"
+  },
+  {
+    "Link": "https://www.blender.org/user-stories/customised-blender-workflow-for-game-assets-at-arrowhead/",
+    "Title": "[EN] Customised Blender Workflow for Game Assets at Arrowhead",
+    "Author": "",
+    "Language": "en",
+    "Description": "Буровую установку для Helldivers 2 сначала собрали в Blender из двух секций на гусеницах. Такую сцепку игра не поддерживала, и установку поставили на 6 колёс.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "blender"
+    ],
+    "Date": "07.12.2026",
+    "Image": "assets/images/305/helldivers.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://newsletter.gamediscover.co/p/surveying-which-steam-games-players",
+    "Title": "[EN] Surveying which Steam games players gift, and why!",
+    "Author": "Simon Carless",
+    "Language": "en",
+    "Description": "GameDiscoverCo опросила около 5,6к игроков . 75% хотя бы раз дарили игру в Steam, а самая популярная причина для подарка — желание поиграть вместе.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "steam"
+    ],
+    "Date": "11.12.2026",
+    "Image": "assets/images/305/steam-gifts.jpg",
+    "WaybackURL": ""
+  },
+  {
+    "Link": "https://erfan-ahmadi.github.io/blog/templates-in-gpu-shaders/",
+    "Title": "[EN] Wait, we have templates in GPU shaders?",
+    "Author": "",
+    "Language": "en",
+    "Description": "Как с помощью шаблонов в HLSL написать один алгоритм для разных типов буферов и выбирать реализацию под возможности видеокарты.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "article",
+    "Tags": [
+      "shaders"
+    ],
+    "Date": "06.12.2026",
+    "Image": "assets/images/305/templates.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261208231157/https://erfan-ahmadi.github.io/blog/templates-in-gpu-shaders/"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=G-MkN_pnJGk",
+    "Title": "Анонсировали Salt and Sacrilege",
+    "Author": "@TheBacklogs",
+    "Language": "en",
+    "Description": "В третьей части серии Salt упор сделали на парирование. Пройти игру вдвоём можно будет локально или по сети.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [],
+    "Date": "09.12.2026",
+    "Image": "assets/images/305/salt.jpg",
+    "WaybackURL": "https://web.archive.org/web/20261213221312/https://www.youtube.com/watch?v=G-MkN_pnJGk"
+  },
+  {
+    "Link": "https://www.youtube.com/watch?v=MY6Kkd5XR3Q&feature=youtu.be",
+    "Title": "2K анонсировала BioShock Memento Mori и ремейк первой BioShock",
+    "Author": "@hunacean",
+    "Language": "en",
+    "Description": "Для Memento Mori показали кинематографический тизер, для ремейка — геймплейный трейлер. Ремейк планируют выпустить в начале 2028 года.",
+    "DigestNumber": 305,
+    "DigestDate": "2026-12-13",
+    "Type": "video",
+    "Tags": [],
+    "Date": "10.12.2026",
+    "Image": "assets/images/305/bioshock.jpg",
+    "WaybackURL": ""
   }
 ]
